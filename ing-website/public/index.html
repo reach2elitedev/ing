@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InG | Elegance, worn well. Sustainable clothing and lifestyle from Sri Lanka</title>
+<meta name="description" content="InG is a mother-and-daughter Sri Lankan brand: handmade Southern Province lace, sustainable clothing, swimwear, bags, jewelry and souvenirs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to shop</a>
+
+<header class="top">
+  <a class="logo" href="#top" aria-label="InG home">
+    <svg viewBox="0 0 120 64" width="84" height="45" aria-hidden="true">
+      <ellipse cx="60" cy="32" rx="57" ry="29" fill="#0E5A47"/>
+      <ellipse cx="60" cy="32" rx="52" ry="24.5" fill="none" stroke="#E6D3A8" stroke-width="1.4"/>
+      <text x="60" y="41" text-anchor="middle" font-family="Great Vibes, cursive" font-size="34" fill="#E6D3A8">InG</text>
+    </svg>
+  </a>
+  <nav id="nav" aria-label="Main">
+    <a href="#shop">Shop</a>
+    <a href="#lace">Our lace</a>
+    <a href="#story">Our story</a>
+    <a href="#overseas">Ship overseas</a>
+  </nav>
+  <div class="tools">
+    <button class="pill" id="cur" aria-label="Switch currency">LKR</button>
+    <button class="bag" id="openBag" aria-label="Open shopping bag">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg>
+      <span id="count">0</span>
+    </button>
+    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="kicker">Sri Lankan, handmade, kind to the planet</p>
+      <h1>Elegance, worn well.</h1>
+      <p class="lead">Sustainable clothing and lifestyle pieces from a mother and daughter in Sri Lanka, starting with the lace their region has been knotting since Dutch times.</p>
+      <div class="cta">
+        <a class="btn" href="#shop">Shop the collection</a>
+        <a class="btn ghost" href="#overseas">Can you ship to me?</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="doily" id="heroDoily"></div>
+      <span class="sticker">Made in<br>Sri Lanka</span>
+      <span class="blob b1"></span><span class="blob b2"></span>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <h2>Two women, one workshop table</h2>
+    <div class="story-grid">
+      <p>InG began as a small sustainable clothing and lifestyle brand for visitors who wanted something real to take home from Sri Lanka. It was started by a mother and her daughter, and it is still run by the two of them.</p>
+      <p>Now we are growing: a wider range for Sri Lankans too, and a more refined, still eco-friendly collection that moves from lace to swimwear, yoga pants, hats and bags, then on to cosmetics, jewelry and souvenirs. One day we want to send all of it to your door, wherever that is.</p>
+    </div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="shop-head">
+      <h2>The collection</h2>
+      <div class="chips" id="chips" role="tablist" aria-label="Product categories"></div>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </section>
+
+  <section class="lace" id="lace">
+    <div class="lace-art" id="laceArt" aria-hidden="true"></div>
+    <div class="lace-copy">
+      <h2>Lace that crossed an ocean</h2>
+      <p>The lace of Sri Lanka's Southern Province arrived with the Dutch, who ruled parts of the island from the 1600s. Local women made the craft their own, and families have kept it going ever since.</p>
+      <ol class="steps">
+        <li><strong>The Dutch period.</strong> Lace-making reaches the southern coast.</li>
+        <li><strong>The Southern Province.</strong> Women pass the patterns down by hand, from mother to daughter.</li>
+        <li><strong>Today.</strong> We turn those same patterns into table mats, trims and jewelry.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="overseas" id="overseas">
+    <div class="ov-copy">
+      <h2>Living outside Sri Lanka?</h2>
+      <p>We are building our overseas shipping country by country. Tell us where you are and what you would like, and we will reply with a shipping cost and a payment link.</p>
+    </div>
+    <form id="enqForm" class="form" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Country<input name="country" autocomplete="country-name" required></label>
+      <label>What would you like?<textarea name="message" rows="3" placeholder="For example: 2 lace table mats and a sun hat"></textarea></label>
+      <button class="btn" type="submit">Send my enquiry</button>
+      <p class="msg" id="enqMsg" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <svg viewBox="0 0 120 64" width="70" height="37" aria-hidden="true"><ellipse cx="60" cy="32" rx="57" ry="29" fill="#E6D3A8"/><text x="60" y="41" text-anchor="middle" font-family="Great Vibes, cursive" font-size="34" fill="#0E5A47">InG</text></svg>
+    <p>Elegance, worn well.</p>
+  </div>
+  <p class="small">&copy; <span id="yr"></span> InG, Sri Lanka. Handmade with care.</p>
+</footer>
+
+<!-- Bag drawer -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag" aria-hidden="true">
+  <div class="drawer-head"><h2>Your bag</h2><button class="x" id="closeBag" aria-label="Close bag">&times;</button></div>
+  <div id="lines" class="lines"></div>
+  <div class="totals" id="totals"></div>
+  <button class="btn wide" id="toCheckout">Check out</button>
+</aside>
+
+<!-- Checkout -->
+<div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle" hidden>
+  <form class="modal-card form" id="coForm" novalidate>
+    <button type="button" class="x" id="closeCo" aria-label="Close">&times;</button>
+    <h2 id="coTitle">Delivery and payment</h2>
+    <fieldset class="where">
+      <legend>Where is this order going?</legend>
+      <label class="radio"><input type="radio" name="where" value="lk" checked> Sri Lanka, including hotel delivery for visitors</label>
+      <label class="radio"><input type="radio" name="where" value="abroad"> Outside Sri Lanka</label>
+    </fieldset>
+    <div id="lkFields">
+      <label>Full name<input name="name" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>Address or hotel name<input name="address" autocomplete="street-address"></label>
+      <label>City<input name="city" autocomplete="address-level2"></label>
+      <fieldset class="pay">
+        <legend>Pay with</legend>
+        <label class="radio"><input type="radio" name="method" value="payhere" checked> Card (PayHere)</label>
+        <label class="radio"><input type="radio" name="method" value="stripe"> Card (Stripe)</label>
+        <label class="radio"><input type="radio" name="method" value="cod"> Pay on delivery</label>
+      </fieldset>
+    </div>
+    <p id="abroadNote" class="note" hidden>We confirm overseas shipping before you pay. Send us your bag and we will reply with a cost and a payment link.</p>
+    <div id="coTotal" class="totals"></div>
+    <button class="btn wide" type="submit" id="coGo">Pay now</button>
+    <p class="msg" id="coMsg" role="status"></p>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

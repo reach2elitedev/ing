@@ -1,0 +1,15 @@
+[
+  {"id":"lace-mat","name":"Heirloom lace table mat","cat":"lace","usd":24,"lkr":7500,"art":"lace","bg":"#F3E7CC","note":"Hand-knotted in the Southern Province"},
+  {"id":"lace-runner","name":"Lace table runner","cat":"lace","usd":48,"lkr":15000,"art":"runner","bg":"#D7EDE4","note":"Dutch-era pattern, made by hand"},
+  {"id":"lace-coasters","name":"Lace coasters, set of 4","cat":"lace","usd":16,"lkr":4900,"art":"coasters","bg":"#FBDDD5","note":"A small piece of heritage"},
+  {"id":"linen-dress","name":"Linen resort dress","cat":"clothing","usd":64,"lkr":19500,"art":"dress","bg":"#D9ECF2","note":"Natural linen, lace trim"},
+  {"id":"lace-top","name":"Lace-trim cotton top","cat":"clothing","usd":38,"lkr":11500,"art":"top","bg":"#F3E7CC","note":"Organic cotton"},
+  {"id":"swimsuit","name":"Recycled-fibre swimsuit","cat":"active","usd":52,"lkr":16000,"art":"swim","bg":"#D9ECF2","note":"Made from recycled fibres"},
+  {"id":"yoga-pants","name":"Yoga pants","cat":"active","usd":45,"lkr":13800,"art":"pants","bg":"#D7EDE4","note":"Soft, stretchy, sun-ready"},
+  {"id":"tote","name":"Reusable shopping bag","cat":"bags","usd":14,"lkr":4200,"art":"tote","bg":"#FBDDD5","note":"Washable cotton canvas"},
+  {"id":"sun-hat","name":"Woven sun hat","cat":"bags","usd":28,"lkr":8500,"art":"hat","bg":"#F3E7CC","note":"Natural fibre, wide brim"},
+  {"id":"belt-bag","name":"Crossbody belt bag","cat":"bags","usd":34,"lkr":10500,"art":"belt","bg":"#D7EDE4","note":"Wear it at the waist or across the body"},
+  {"id":"balm","name":"Coconut and cinnamon body balm","cat":"beauty","usd":15,"lkr":4600,"art":"balm","bg":"#FBDDD5","note":"Plant-based, small batch"},
+  {"id":"earrings","name":"Lace-pattern drop earrings","cat":"beauty","usd":30,"lkr":9200,"art":"earrings","bg":"#D9ECF2","note":"Recycled brass"},
+  {"id":"gift-box","name":"Sri Lanka souvenir gift box","cat":"souvenirs","usd":42,"lkr":12800,"art":"gift","bg":"#F3E7CC","note":"Lace coaster, balm and postcard"}
+]
